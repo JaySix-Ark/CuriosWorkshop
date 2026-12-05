@@ -18,8 +18,14 @@ config/icon="res://icon.svg"
 [display]
 
 window/size/viewport_width=1100
-window/size/viewport_height=740
+window/size/viewport_height=780
+window/size/window_width_override=1920
+window/size/window_height_override=1080
 window/stretch/mode="canvas_items"
+
+[dotnet]
+
+project/assembly_name="AntiqueShop"
 
 [physics]
 
