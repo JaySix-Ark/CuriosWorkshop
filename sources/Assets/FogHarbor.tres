@@ -1,0 +1,30 @@
+[gd_resource type="Resource" format=3 uid="uid://bef2tjlwimkpq"]
+
+[ext_resource type="Script" uid="uid://dfmqkwmqilo5j" path="res://sources/Scripts/shop_case.gd" id="1"]
+[ext_resource type="Script" uid="uid://dilthxvjperj6" path="res://sources/Scripts/antique_item.gd" id="2"]
+
+[sub_resource type="Resource" id="Warehouse"]
+script = ExtResource("2")
+display_name = "창고 등잔"
+observation = "손잡이 아래에 반달 모양의 흠집이 있다. 유리는 투명하다."
+appraisal = "부둣가 창고에서 쓰던 등잔이다. 불이 꺼져도 유리의 색은 변하지 않는다."
+
+[sub_resource type="Resource" id="Ferry"]
+script = ExtResource("2")
+display_name = "나룻배 등잔"
+observation = "손잡이 고리 바로 아래에 반달 모양의 흠집이 있다. 유리는 누르스름하다."
+appraisal = "안개가 잦은 항구의 나룻배에서 썼다. 식은 유리는 노란빛을 띠지만 불이 켜지면 푸르게 보인다."
+
+[sub_resource type="Resource" id="Lighthouse"]
+script = ExtResource("2")
+display_name = "등대지기 등잔"
+observation = "손잡이에 흠집이 없다. 받침 옆면에 반달 모양의 흠집이 있다."
+appraisal = "등대지기의 야간 순찰용이다. 불을 켜면 유리가 푸르게 보인다."
+
+[resource]
+script = ExtResource("1")
+title = "안개 항구의 등잔"
+letter = "안개가 내려앉으면 할아버지는 늘 같은 등잔을 들고 나가셨어요. 불을 붙일 때 유리가 푸르게 보였고, 손잡이 바로 밑에는 제가 떨어뜨려 생긴 반달 모양 흠집이 있었어요. 그 등잔을 찾아 주실 수 있나요?"
+candidates = Array[ExtResource("2")]([SubResource("Warehouse"), SubResource("Ferry"), SubResource("Lighthouse")])
+solution = SubResource("Ferry")
+explanation = "나룻배 등잔은 손잡이 아래의 반달 흠집과 불을 켰을 때 푸르게 보이는 유리, 두 단서가 모두 편지와 일치합니다."
